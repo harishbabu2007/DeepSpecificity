@@ -12,9 +12,6 @@ The model is designed to learn structural determinants of protein–DNA recognit
 * Automatic preprocessing pipeline from PDB structures
 * Predicts forward and reverse-complement binding motifs
 
-## Architecture
-![Alt text description](images/architecture.jpg)
-
 ## Installation
 
 Clone the repository and install the required dependencies.
