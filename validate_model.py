@@ -154,8 +154,8 @@ def validate(checkpoint_path, val_data_dir):
                 shape_fwd = shape_fwd.unsqueeze(0)
                 shape_rev = shape_rev.unsqueeze(0)
 
-                pred_fwd = model(dna_fwd, shape_fwd, prot)
-                pred_rc = model(dna_rc, shape_rev, prot)
+                pred_fwd = model(dna_fwd, shape_fwd, prot, distance_matrix)
+                pred_rc = model(dna_rc, shape_rev, prot, distance_matrix)
 
                 target_fwd = item["target_pwm_forward"].to(device)
                 target_rev = item["target_pwm_reverse"].to(device)

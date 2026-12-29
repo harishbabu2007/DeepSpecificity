@@ -350,10 +350,10 @@ def process_directory(pdb_dir, output_dir, hydrogenated_dir):
     annotations = load_motif_annotations(
         [
             "../data/specificity_train.json",
-            "../data/specificity_test.json",
-            "../data/specificity_valid.json",
-            "../data/specificity_evaluation_test.json",
-            "../data/specificity_evaluation_valid.json"
+            "../data/specificity_train_2.json",
+            "../data/specificity_train_3.json",
+            "../data/specificity_evaluation_valid2.json",
+            "../data/specificity_evaluation_valid1.json"
         ]
     )
     print(f"Loaded {len(annotations)} annotated structures.\n")
