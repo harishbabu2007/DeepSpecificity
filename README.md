@@ -40,7 +40,7 @@ These JSON files are **split lists**, not guarantees that every listed PDB struc
 
 For the reported checkpoint evaluation, 43 samples from the two validation splits passed preprocessing and were evaluated. The training and validation PDB ID lists are disjoint.
 
-See [`docs/evaluation.md`](docs/evaluation.md) for the PDB download, preprocessing, `.npz` generation, and validation workflow, along with checkpoint details and reported metrics.
+See [`evaluation.md`](evaluation.md) for the PDB download, preprocessing, `.npz` generation, and validation workflow, along with checkpoint details and reported metrics.
 
 ## Model Checkpoints
 
